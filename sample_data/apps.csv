@@ -1,0 +1,9 @@
+App,Vendor,Version,Owner,Critical,Win11,TestedOn,Notes
+Microsoft 365 Apps,Microsoft,Current Channel,Workplace engineering,Yes,Certified by vendor,,
+NetGate VPN,NetGate,6.2,Network team,Yes,Tested with issues,2026-11-26,the profile does not survive the upgrade; reinstall it afterwards
+FinanzasPlus,FinanzasPlus,12.4,Finance,Yes,Tested OK,2026-09-15,
+PlanoCAD,Plano Software,2024 SP2,Engineering,Yes,Certified by vendor,2026-11-03,
+LabelPro,LabelPro,7.2,Bilbao logistics,No,Failed,2026-12-14,prints blank labels with the Windows 11 print driver; the vendor's fix is due in the first quarter
+TransLog Client,TransLog,3.4,Logistics IT,Yes,Not tested,,
+WMS Desk,Almacen Sistemas,5.2,,Yes,Not tested,,runs on the warehouse shared PCs
+Timesheet Classic,in-house,2.1,,No,Not tested,,

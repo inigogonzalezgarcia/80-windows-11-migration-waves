@@ -1,0 +1,8 @@
+Wave,Name,PlannedStart,PlannedEnd,GoNoGo,ChangeRef,Owner,Pilot,Notes
+W0,Pilot · IT,2026-06-08,2026-06-19,2026-06-03,CHG-2210,Workplace engineering,Yes,23H2 image; production waves on 24H2
+W1,Madrid · Finance and HR,2026-10-05,2026-10-16,2026-09-28,CHG-2391,Migration lead,No,
+W2,Madrid · Sales and Operations,2026-11-02,2026-11-20,2026-10-26,CHG-2433,Migration lead,No,
+W3,Barcelona office,2026-11-30,2026-12-18,2026-11-23,CHG-2480,Migration lead,No,
+W4,Bilbao office,2027-01-11,2027-01-22,,,Migration lead,No,after the Christmas change freeze
+W5,Zaragoza warehouse,2027-01-25,2027-02-05,2027-01-18,CHG-2517,Migration lead,No,weekend slots for the shared PCs
+W6,Madrid · Engineering,2027-02-08,2027-02-26,2027-02-01,CHG-2520,Migration lead,No,

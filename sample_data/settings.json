@@ -1,0 +1,29 @@
+{
+  "organisation": "Litware",
+  "review": "2026-12-21 09:00",
+  "target_release": "24H2",
+  "out_of_service": {
+    "21H2": "2024-10-08",
+    "22H2": "2025-10-14",
+    "23H2": "2026-11-10"
+  },
+  "win10_end": "2025-10-14",
+  "min_ram_gb": 8,
+  "min_free_disk_gb": 25,
+  "seen_days": 30,
+  "lead_days": 42,
+  "app_days": 30,
+  "gonogo_days": 21,
+  "retry_days": 3,
+  "max_fail_rate": 5.0,
+  "score_amber": 90.0,
+  "score_red": 75.0,
+  "previous_score": 60.5,
+  "owners": {
+    "workplace": "Workplace engineering",
+    "desk": "Service desk",
+    "apps": "Application owners",
+    "assets": "IT asset management",
+    "lead": "Migration lead"
+  }
+}
